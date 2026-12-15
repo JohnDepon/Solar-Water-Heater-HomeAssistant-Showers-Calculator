@@ -1,0 +1,86 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Solar water heater",
+        "description": "Pick the 4 temperature sensors in the tank, from top to bottom and spaced evenly, and the sensor on the cold water inlet.",
+        "data": {
+          "name": "Name",
+          "zone_top_sensor": "Tank top sensor",
+          "zone_upper_middle_sensor": "Tank upper middle sensor",
+          "zone_lower_middle_sensor": "Tank lower middle sensor",
+          "zone_bottom_sensor": "Tank bottom sensor",
+          "inlet_sensor": "Cold water inlet sensor",
+          "tank_orientation": "Tank orientation",
+          "capacity": "Tank capacity",
+          "shower_temperature": "Shower temperature",
+          "shower_volume": "Water per shower",
+          "fallback_mains_temperature": "Fallback mains temperature"
+        },
+        "data_description": {
+          "name": "Used for the device and the entity IDs.",
+          "inlet_sensor": "Its lowest reading over the last 24 hours is used as the mains water temperature.",
+          "tank_orientation": "A round tank lying horizontally holds more water in its middle zones.",
+          "shower_temperature": "Temperature at the shower head.",
+          "shower_volume": "Litres of mixed water one shower uses.",
+          "fallback_mains_temperature": "Used only when the inlet sensor has no value."
+        }
+      }
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Solar water heater settings",
+        "data": {
+          "zone_top_sensor": "Tank top sensor",
+          "zone_upper_middle_sensor": "Tank upper middle sensor",
+          "zone_lower_middle_sensor": "Tank lower middle sensor",
+          "zone_bottom_sensor": "Tank bottom sensor",
+          "inlet_sensor": "Cold water inlet sensor",
+          "tank_orientation": "Tank orientation",
+          "capacity": "Tank capacity",
+          "shower_temperature": "Shower temperature",
+          "shower_volume": "Water per shower",
+          "fallback_mains_temperature": "Fallback mains temperature"
+        },
+        "data_description": {
+          "inlet_sensor": "Its lowest reading over the last 24 hours is used as the mains water temperature.",
+          "tank_orientation": "A round tank lying horizontally holds more water in its middle zones.",
+          "shower_temperature": "Temperature at the shower head.",
+          "shower_volume": "Litres of mixed water one shower uses.",
+          "fallback_mains_temperature": "Used only when the inlet sensor has no value."
+        }
+      }
+    }
+  },
+  "selector": {
+    "tank_orientation": {
+      "options": {
+        "horizontal": "Horizontal (round tank lying down)",
+        "vertical": "Vertical (standing)"
+      }
+    }
+  },
+  "entity": {
+    "sensor": {
+      "mains_temperature": {
+        "name": "Mains temperature"
+      },
+      "water_at_shower_temp": {
+        "name": "Water at shower temp"
+      },
+      "showers_available": {
+        "name": "Showers available",
+        "state_attributes": {
+          "whole_showers": {
+            "name": "Whole showers"
+          },
+          "mains_temperature": {
+            "name": "Mains temperature"
+          }
+        }
+      }
+    }
+  }
+}

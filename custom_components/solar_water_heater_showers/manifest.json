@@ -1,0 +1,13 @@
+{
+  "domain": "solar_water_heater_showers",
+  "name": "Solar Water Heater Showers Calculator",
+  "after_dependencies": ["recorder"],
+  "codeowners": ["@JohnDepon"],
+  "config_flow": true,
+  "documentation": "https://github.com/JohnDepon/Solar-Water-Heater-HomeAssistant-Showers-Calculator",
+  "integration_type": "service",
+  "iot_class": "calculated",
+  "issue_tracker": "https://github.com/JohnDepon/Solar-Water-Heater-HomeAssistant-Showers-Calculator/issues",
+  "requirements": [],
+  "version": "1.0.0"
+}
