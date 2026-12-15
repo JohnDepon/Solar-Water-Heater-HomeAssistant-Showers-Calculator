@@ -2,6 +2,7 @@
   "domain": "solar_water_heater_showers",
   "name": "Solar Water Heater Showers Calculator",
   "after_dependencies": ["recorder"],
+  "categories": ["climate.water_heaters"],
   "codeowners": ["@JohnDepon"],
   "config_flow": true,
   "documentation": "https://github.com/JohnDepon/Solar-Water-Heater-HomeAssistant-Showers-Calculator",
